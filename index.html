@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Grok Fact Check Desk</title>
+    <meta
+      name="description"
+      content="Daily, source-linked fact-checks of viral claims. A public desk of verdicts researched from reliable sources."
+    />
+    <meta name="theme-color" content="#1b2a24" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to checks</a>
+
+    <header class="masthead">
+      <div class="masthead-inner">
+        <p class="kicker">Public desk · daily edition</p>
+        <div class="title-row">
+          <h1>Grok Fact Check Desk</h1>
+          <p class="built-with">Built with Grok</p>
+        </div>
+        <p class="tagline">Daily, source-linked fact-checks of viral claims</p>
+        <p class="status-line" id="status-line">
+          Last checked: <span id="last-checked">Loading…</span>
+        </p>
+      </div>
+    </header>
+
+    <div class="banner" id="example-banner" hidden>
+      <p>
+        <strong>Example data.</strong>
+        The live check list is still empty, so the desk is showing fictional
+        sample items. Real checks will replace these after the first daily run.
+      </p>
+    </div>
+
+    <main id="main">
+      <section class="toolbar" aria-labelledby="filters-heading">
+        <h2 id="filters-heading" class="visually-hidden">Filter and search</h2>
+
+        <div class="search-field">
+          <label for="search">Search claims</label>
+          <input
+            id="search"
+            type="search"
+            name="search"
+            placeholder="Search claim, explanation, or topic"
+            autocomplete="off"
+          />
+        </div>
+
+        <fieldset class="filter-group">
+          <legend>Verdict</legend>
+          <div class="chip-row" id="verdict-filters" role="group" aria-label="Filter by verdict">
+            <button type="button" class="chip" data-filter="verdict" data-value="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-filter="verdict" data-value="True" aria-pressed="false">True</button>
+            <button type="button" class="chip" data-filter="verdict" data-value="False" aria-pressed="false">False</button>
+            <button type="button" class="chip" data-filter="verdict" data-value="Misleading" aria-pressed="false">Misleading</button>
+            <button type="button" class="chip" data-filter="verdict" data-value="Unproven" aria-pressed="false">Unproven</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Topic</legend>
+          <div class="chip-row" id="topic-filters" role="group" aria-label="Filter by topic">
+            <button type="button" class="chip" data-filter="topic" data-value="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-filter="topic" data-value="Science" aria-pressed="false">Science</button>
+            <button type="button" class="chip" data-filter="topic" data-value="Health" aria-pressed="false">Health</button>
+            <button type="button" class="chip" data-filter="topic" data-value="Tech" aria-pressed="false">Tech</button>
+            <button type="button" class="chip" data-filter="topic" data-value="World" aria-pressed="false">World</button>
+            <button type="button" class="chip" data-filter="topic" data-value="Economy" aria-pressed="false">Economy</button>
+            <button type="button" class="chip" data-filter="topic" data-value="Other" aria-pressed="false">Other</button>
+          </div>
+        </fieldset>
+      </section>
+
+      <p class="results-meta" id="results-meta" aria-live="polite"></p>
+
+      <div id="error-state" class="empty-state" hidden>
+        <h2>The desk could not load its files</h2>
+        <p>Refresh the page, or try again later. The checks are stored as static JSON beside this site.</p>
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <h2>No checks match these filters</h2>
+        <p>Clear the search box or choose All under verdict and topic to see every item on the desk.</p>
+        <button type="button" class="text-button" id="reset-filters">Reset filters</button>
+      </div>
+
+      <ol class="card-list" id="card-list"></ol>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Verdicts rest on the sources listed with each card. This desk checks
+        claims, not people. If a published item looks wrong, open an issue on
+        the repository.
+      </p>
+    </footer>
+
+    <noscript>
+      <p class="noscript">This desk needs JavaScript to load the daily checks.</p>
+    </noscript>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "2026-12-23-1",
+    "date": "2026-12-23",
+    "claim": "Example: A newly catalogued moon of Jupiter is composed entirely of frozen lemonade.",
+    "claim_source_url": "https://example.com/posts/jupiter-lemonade-moon",
+    "topic": "Science",
+    "verdict": "False",
+    "explanation": "No astronomical catalogue lists a Jovian moon made of lemonade. The sample bulletins describe ordinary icy bodies and treat the lemonade story as a joke that spread without evidence.",
+    "sources": [
+      {
+        "title": "Example Observatory monthly bulletin",
+        "url": "https://example.com/sources/observatory-bulletin"
+      },
+      {
+        "title": "Example Planetary Society note on outer moons",
+        "url": "https://example.com/sources/planetary-society-moons"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-2",
+    "date": "2026-12-23",
+    "claim": "Example: Drinking eight glasses of lemonade each morning cures the common cold overnight.",
+    "claim_source_url": "https://example.com/posts/lemonade-cold-cure",
+    "topic": "Health",
+    "verdict": "Misleading",
+    "explanation": "Fluids can ease discomfort during a cold, but the sample clinic notes say lemonade does not cure a viral infection overnight. The claim turns ordinary hydration advice into a promised cure.",
+    "sources": [
+      {
+        "title": "Example Clinic guide to common colds",
+        "url": "https://example.com/sources/clinic-cold-guide"
+      },
+      {
+        "title": "Example Public Health hydration leaflet",
+        "url": "https://example.com/sources/public-health-hydration"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-1",
+    "date": "2026-12-22",
+    "claim": "Example: A new phone application can fully recharge a handset using only nearby café Wi-Fi.",
+    "claim_source_url": "https://example.com/posts/wifi-phone-charging",
+    "topic": "Tech",
+    "verdict": "Unproven",
+    "explanation": "The sample engineering notes describe low-power wireless experiments, not a consumer app that fills a phone battery from café Wi-Fi. No independent test of the claimed product has been published.",
+    "sources": [
+      {
+        "title": "Example Institute wireless power briefing",
+        "url": "https://example.com/sources/wireless-power-briefing"
+      },
+      {
+        "title": "Example Consumer Lab device testing FAQ",
+        "url": "https://example.com/sources/consumer-lab-faq"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-2",
+    "date": "2026-12-22",
+    "claim": "Example: The city of Atlantis has been admitted as a full member of the United Nations.",
+    "claim_source_url": "https://example.com/posts/atlantis-un-membership",
+    "topic": "World",
+    "verdict": "False",
+    "explanation": "The sample diplomatic register lists no member state named Atlantis. The circulating post offers no treaty, vote record, or official notice to support the membership claim.",
+    "sources": [
+      {
+        "title": "Example Diplomatic Register of members",
+        "url": "https://example.com/sources/diplomatic-register"
+      },
+      {
+        "title": "Example Gazette report on membership procedure",
+        "url": "https://example.com/sources/gazette-membership"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-1",
+    "date": "2026-12-21",
+    "claim": "Example: In the fictional town of Paperwick, the market clock is wound every Sunday at noon.",
+    "claim_source_url": "https://example.com/posts/paperwick-market-clock",
+    "topic": "Other",
+    "verdict": "True",
+    "explanation": "Two sample town notices say the Paperwick market clock is wound each Sunday at noon. The claim matches those notices and does not add extra detail.",
+    "sources": [
+      {
+        "title": "Example Paperwick town council minutes",
+        "url": "https://example.com/sources/paperwick-minutes"
+      },
+      {
+        "title": "Example County Almanac entry for Paperwick",
+        "url": "https://example.com/sources/county-almanac-paperwick"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-2",
+    "date": "2026-12-21",
+    "claim": "Example: A single 1850 gold coin now sells for more than the combined value of every listed company.",
+    "claim_source_url": "https://example.com/posts/gold-coin-market-value",
+    "topic": "Economy",
+    "verdict": "False",
+    "explanation": "Sample auction records show rare coins selling for thousands, not for more than global equity markets. The claim compares a single collectable with a total that is many orders of magnitude larger.",
+    "sources": [
+      {
+        "title": "Example Auction House rare coin results",
+        "url": "https://example.com/sources/auction-coin-results"
+      },
+      {
+        "title": "Example Markets Office note on equity totals",
+        "url": "https://example.com/sources/markets-office-equity"
+      }
+    ]
+  }
+]
