@@ -8,12 +8,13 @@
       name="description"
       content="Daily, source-linked fact-checks of viral claims. A public desk of verdicts researched from reliable sources."
     />
-    <meta name="theme-color" content="#1b2a24" />
+    <meta name="theme-color" content="#FAFAF8" />
+    <meta name="color-scheme" content="light" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -21,90 +22,255 @@
   <body>
     <a class="skip-link" href="#main">Skip to checks</a>
 
-    <header class="masthead">
-      <div class="masthead-inner">
-        <p class="kicker">Public desk · daily edition</p>
-        <div class="title-row">
-          <h1>Grok Fact Check Desk</h1>
-          <p class="built-with">Built with Grok</p>
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
+              <path
+                d="M5 12.5 9.5 17 19 7.5"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand-name">Grok Fact Check Desk</span>
+        </a>
+
+        <nav class="header-nav" aria-label="Other projects">
+          <a href="https://lim792.github.io/grok-changelog-watch/">Changelog Watch</a>
+          <a href="https://lim792.github.io/grok-polyglot-notes/">Polyglot Notes</a>
+          <a href="https://lim792.github.io/ai-model-tracker/">Model Tracker</a>
+          <a href="https://lim792.github.io/ai-price-finder/">Price Finder</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="projects-toggle"
+            id="projects-toggle"
+            aria-expanded="false"
+            aria-controls="projects-menu"
+          >
+            Projects
+          </button>
+          <a
+            class="icon-button"
+            href="https://github.com/lim792/grok-fact-check-desk"
+            aria-label="View the repository on GitHub"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.38-.01 2.49-.01 2.83 0 .27.18.6.69.49A10.05 10.05 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"
+              />
+            </svg>
+          </a>
         </div>
-        <p class="tagline">Daily, source-linked fact-checks of viral claims</p>
-        <p class="status-line" id="status-line">
-          Last checked: <span id="last-checked">Loading…</span>
-        </p>
+      </div>
+
+      <div class="projects-menu" id="projects-menu" hidden>
+        <nav aria-label="All projects">
+          <a href="https://lim792.github.io/grok-changelog-watch/">Grok Changelog Watch</a>
+          <a href="https://lim792.github.io/grok-polyglot-notes/">Grok Polyglot Notes</a>
+          <a href="https://lim792.github.io/grok-fact-check-desk/" aria-current="page">Grok Fact Check Desk</a>
+          <a href="https://lim792.github.io/ai-model-tracker/">AI Model Tracker</a>
+          <a href="https://lim792.github.io/ai-price-finder/">AI Price Finder</a>
+        </nav>
       </div>
     </header>
 
-    <div class="banner" id="example-banner" hidden>
-      <p>
-        <strong>Example data.</strong>
-        The live check list is still empty, so the desk is showing fictional
-        sample items. Real checks will replace these after the first daily run.
-      </p>
-    </div>
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Updated daily</p>
+        <h1>Daily verdicts, with the sources attached</h1>
+        <p class="hero-lead">
+          Source-linked fact-checks of viral claims. Each card restates the claim,
+          records a verdict, and cites the pages that were opened.
+        </p>
+        <p class="hero-meta">
+          <span class="status-dot" id="status-dot" hidden></span>
+          <span>Last checked <span id="last-checked">Loading…</span></span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span id="item-count">Loading checks…</span>
+        </p>
+      </div>
+    </section>
 
-    <main id="main">
-      <section class="toolbar" aria-labelledby="filters-heading">
-        <h2 id="filters-heading" class="visually-hidden">Filter and search</h2>
-
-        <div class="search-field">
-          <label for="search">Search claims</label>
-          <input
-            id="search"
-            type="search"
-            name="search"
-            placeholder="Search claim, explanation, or topic"
-            autocomplete="off"
-          />
-        </div>
-
-        <fieldset class="filter-group">
-          <legend>Verdict</legend>
-          <div class="chip-row" id="verdict-filters" role="group" aria-label="Filter by verdict">
-            <button type="button" class="chip" data-filter="verdict" data-value="all" aria-pressed="true">All</button>
-            <button type="button" class="chip" data-filter="verdict" data-value="True" aria-pressed="false">True</button>
-            <button type="button" class="chip" data-filter="verdict" data-value="False" aria-pressed="false">False</button>
-            <button type="button" class="chip" data-filter="verdict" data-value="Misleading" aria-pressed="false">Misleading</button>
-            <button type="button" class="chip" data-filter="verdict" data-value="Unproven" aria-pressed="false">Unproven</button>
-          </div>
-        </fieldset>
-
-        <fieldset class="filter-group">
-          <legend>Topic</legend>
-          <div class="chip-row" id="topic-filters" role="group" aria-label="Filter by topic">
-            <button type="button" class="chip" data-filter="topic" data-value="all" aria-pressed="true">All</button>
-            <button type="button" class="chip" data-filter="topic" data-value="Science" aria-pressed="false">Science</button>
-            <button type="button" class="chip" data-filter="topic" data-value="Health" aria-pressed="false">Health</button>
-            <button type="button" class="chip" data-filter="topic" data-value="Tech" aria-pressed="false">Tech</button>
-            <button type="button" class="chip" data-filter="topic" data-value="World" aria-pressed="false">World</button>
-            <button type="button" class="chip" data-filter="topic" data-value="Economy" aria-pressed="false">Economy</button>
-            <button type="button" class="chip" data-filter="topic" data-value="Other" aria-pressed="false">Other</button>
-          </div>
-        </fieldset>
+    <div class="page">
+      <section class="stat-strip" id="stat-strip" aria-label="Verdict summary">
+        <button type="button" class="stat-card stat-true" data-stat-verdict="True">
+          <span class="stat-label">True</span>
+          <span class="stat-value" id="count-true">–</span>
+        </button>
+        <button type="button" class="stat-card stat-false" data-stat-verdict="False">
+          <span class="stat-label">False</span>
+          <span class="stat-value" id="count-false">–</span>
+        </button>
+        <button type="button" class="stat-card stat-misleading" data-stat-verdict="Misleading">
+          <span class="stat-label">Misleading</span>
+          <span class="stat-value" id="count-misleading">–</span>
+        </button>
+        <button type="button" class="stat-card stat-unproven" data-stat-verdict="Unproven">
+          <span class="stat-label">Unproven</span>
+          <span class="stat-value" id="count-unproven">–</span>
+        </button>
       </section>
 
-      <p class="results-meta" id="results-meta" aria-live="polite"></p>
-
-      <div id="error-state" class="empty-state" hidden>
-        <h2>The desk could not load its files</h2>
-        <p>Refresh the page, or try again later. The checks are stored as static JSON beside this site.</p>
+      <div class="notice notice-info" id="example-banner" hidden>
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p>
+          <strong>Example data.</strong>
+          The live check list is still empty, so the desk is showing fictional
+          sample items. Real checks will replace these after the first daily run.
+        </p>
       </div>
 
-      <div id="empty-state" class="empty-state" hidden>
-        <h2>No checks match these filters</h2>
-        <p>Clear the search box or choose All under verdict and topic to see every item on the desk.</p>
-        <button type="button" class="text-button" id="reset-filters">Reset filters</button>
-      </div>
+      <main id="main">
+        <section class="toolbar" aria-labelledby="filters-heading">
+          <h2 id="filters-heading" class="visually-hidden">Filter and search</h2>
 
-      <ol class="card-list" id="card-list"></ol>
-    </main>
+          <div class="toolbar-row">
+            <div class="search-field">
+              <label class="visually-hidden" for="search">Search claims</label>
+              <span class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
+                  <circle cx="11" cy="11" r="6.25" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M16 16.5 20 20.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <input
+                id="search"
+                type="search"
+                name="search"
+                placeholder="Search claim, explanation, or topic"
+                autocomplete="off"
+              />
+              <button type="button" class="search-clear" id="search-clear" hidden aria-label="Clear search">
+                ×
+              </button>
+            </div>
+
+            <button
+              type="button"
+              class="filters-toggle"
+              id="filters-toggle"
+              aria-expanded="false"
+              aria-controls="topic-panel"
+            >
+              Filters
+            </button>
+          </div>
+
+          <div class="filter-block">
+            <p class="filter-label" id="verdict-label">Verdict</p>
+            <div
+              class="segmented"
+              id="verdict-filters"
+              role="radiogroup"
+              aria-labelledby="verdict-label"
+            >
+              <button type="button" class="segment" role="radio" data-filter="verdict" data-value="all" aria-checked="true">All</button>
+              <button type="button" class="segment" role="radio" data-filter="verdict" data-value="True" aria-checked="false">True</button>
+              <button type="button" class="segment" role="radio" data-filter="verdict" data-value="False" aria-checked="false">False</button>
+              <button type="button" class="segment" role="radio" data-filter="verdict" data-value="Misleading" aria-checked="false">Misleading</button>
+              <button type="button" class="segment" role="radio" data-filter="verdict" data-value="Unproven" aria-checked="false">Unproven</button>
+            </div>
+          </div>
+
+          <div class="topic-panel" id="topic-panel">
+            <div class="topic-panel-head">
+              <p class="filter-label" id="topic-label">Topic</p>
+              <button type="button" class="sheet-close" id="sheet-close">Done</button>
+            </div>
+            <div class="chip-row" id="topic-filters" role="group" aria-labelledby="topic-label">
+              <button type="button" class="chip" data-filter="topic" data-value="all" aria-pressed="true">All</button>
+              <button type="button" class="chip" data-filter="topic" data-value="Science" aria-pressed="false">Science</button>
+              <button type="button" class="chip" data-filter="topic" data-value="Health" aria-pressed="false">Health</button>
+              <button type="button" class="chip" data-filter="topic" data-value="Tech" aria-pressed="false">Tech</button>
+              <button type="button" class="chip" data-filter="topic" data-value="World" aria-pressed="false">World</button>
+              <button type="button" class="chip" data-filter="topic" data-value="Economy" aria-pressed="false">Economy</button>
+              <button type="button" class="chip" data-filter="topic" data-value="Other" aria-pressed="false">Other</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="results-bar">
+          <p class="results-meta" id="results-meta" aria-live="polite"></p>
+          <button type="button" class="ghost-button" id="reset-filters" hidden>Reset filters</button>
+        </div>
+
+        <div id="loading-state" class="skeleton-list" aria-hidden="true">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+
+        <div id="error-state" class="notice notice-error" hidden>
+          <span class="notice-icon" aria-hidden="true">!</span>
+          <div>
+            <h2>The desk could not load its files</h2>
+            <p>Refresh the page, or try again later. The checks are stored as static JSON beside this site.</p>
+            <button type="button" class="secondary-button" id="retry-load">Try again</button>
+          </div>
+        </div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none">
+              <circle cx="11" cy="11" r="6.25" stroke="currentColor" stroke-width="1.8" />
+              <path d="M16 16.5 20 20.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </div>
+          <h2>No checks match these filters</h2>
+          <p>Clear the search box or choose All under verdict and topic to see every item on the desk.</p>
+          <button type="button" class="secondary-button" id="empty-reset">Reset filters</button>
+        </div>
+
+        <ol class="card-list" id="card-list"></ol>
+      </main>
+    </div>
 
     <footer class="site-footer">
-      <p>
-        Verdicts rest on the sources listed with each card. This desk checks
-        claims, not people. If a published item looks wrong, open an issue on
-        the repository.
-      </p>
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-heading">About this site</p>
+            <p class="footer-title">Grok Fact Check Desk</p>
+            <p class="footer-copy">Daily, source-linked fact-checks of viral claims.</p>
+            <p class="footer-copy">Data collected by a Grok Bot routine. Site built with Grok Build.</p>
+            <p class="footer-copy">This desk checks claims, not people.</p>
+            <p><a href="https://github.com/lim792/grok-fact-check-desk">View the repository</a></p>
+          </div>
+          <div>
+            <p class="footer-heading">Projects</p>
+            <ul class="footer-links">
+              <li><a href="https://lim792.github.io/grok-changelog-watch/">Grok Changelog Watch</a></li>
+              <li><a href="https://lim792.github.io/grok-polyglot-notes/">Grok Polyglot Notes</a></li>
+              <li>
+                <a href="https://lim792.github.io/grok-fact-check-desk/" aria-current="page">
+                  Grok Fact Check Desk
+                  <span class="visually-hidden">(you are here)</span>
+                </a>
+              </li>
+              <li><a href="https://lim792.github.io/ai-model-tracker/">AI Model Tracker</a></li>
+              <li><a href="https://lim792.github.io/ai-price-finder/">AI Price Finder</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="footer-heading">Data</p>
+            <p class="footer-copy">Last checked <span id="footer-last-checked">Loading…</span></p>
+            <p><a href="https://github.com/lim792/grok-fact-check-desk/issues">Report an issue</a></p>
+          </div>
+          <div>
+            <p class="footer-heading">Links</p>
+            <p><a href="https://github.com/lim792">GitHub profile</a></p>
+          </div>
+        </div>
+        <p class="footer-bottom">© 2026 lim792 · Made with care</p>
+      </div>
     </footer>
 
     <noscript>

@@ -27,7 +27,7 @@ flowchart LR
   reader[Reader] --> site
 ```
 
-GitHub Pages serves the repository root from `main`. The routine prompt lives in [`prompts/fact-check-routine.md`](prompts/fact-check-routine.md). Schema notes live in [`data/README.md`](data/README.md).
+GitHub Pages serves the repository root from `main`. The routine prompt lives in [`prompts/fact-check-routine.md`](prompts/fact-check-routine.md). Schema notes live in [`data/README.md`](data/README.md). The shared light-mode design system is copied in [`docs/DESIGN.md`](docs/DESIGN.md).
 
 ## Methodology
 
