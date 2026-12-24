@@ -1,1 +1,97 @@
-[]
+[
+  {
+    "id": "2026-12-24-1",
+    "date": "2026-12-24",
+    "claim": "Tesla delivered its first personally owned Cybercab without a steering wheel or pedals in Austin, with the vehicle driving itself to the buyer.",
+    "claim_source_url": "https://x.com/niccruzpatane/status/2135572348728476101",
+    "topic": "Tech",
+    "verdict": "True",
+    "explanation": "Tesla delivered its first steering-wheel-less, pedal-free Cybercab to a private buyer in Austin, Texas, on 23 December 2026, with the car driving itself from the factory to the owner's home. TechCrunch and The Verge reported that private use is currently restricted to approved robotaxi areas, and the vehicle remains under US federal safety investigation.",
+    "sources": [
+      {
+        "title": "Tesla delivers its first Cybercab to a private customer — TechCrunch",
+        "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      },
+      {
+        "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer — The Verge",
+        "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-2",
+    "date": "2026-12-24",
+    "claim": "The US Food and Drug Administration cleared a clinical trial that will inject chlorine dioxide, an industrial bleaching agent, into the tumours of patients with advanced cancer.",
+    "claim_source_url": "https://x.com/TheRealSantino/status/2135760169367667092",
+    "topic": "Health",
+    "verdict": "True",
+    "explanation": "The FDA issued a 'study may proceed' letter permitting an early-stage clinical trial in which an experimental chlorine dioxide solution, CDX-101, will be injected directly into tumours in patients with advanced cancer. Both The Guardian and Snopes emphasise that clearing a clinical trial does not mean the agency has approved chlorine dioxide as a safe or effective cancer treatment.",
+    "sources": [
+      {
+        "title": "FDA approves clinical trial that will inject cancer patients with bleach — The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach"
+      },
+      {
+        "title": "What to know about FDA-cleared trial injecting bleaching agent into cancer tumors — Snopes",
+        "url": "https://www.snopes.com/fact-check/fda-approved-bleach-cancer-trial/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-3",
+    "date": "2026-12-24",
+    "claim": "Ukrainian President Volodymyr Zelenskyy signed a law establishing a legal and tax framework for cryptocurrency, including a 23% tax on realised profits and tax-free crypto-to-crypto swaps from July 2027.",
+    "claim_source_url": "https://x.com/CryptoPatel/status/2135804883655696391",
+    "topic": "World",
+    "verdict": "True",
+    "explanation": "Verkhovna Rada records show President Volodymyr Zelenskyy signed Ukraine's virtual assets regulation and taxation law on 23 December 2026, with most provisions taking effect on 1 July 2027. Individuals face a combined 23% rate (18% personal income tax plus a 5% military levy) on net annual crypto profits, whilst crypto-to-crypto swaps are untaxed and losses may be carried forward.",
+    "sources": [
+      {
+        "title": "President signs law on legalization of cryptocurrency in Ukraine — Ukrainian News Agency",
+        "url": "https://ukranews.com/en/news/1195739-president-signs-law-on-legalization-of-cryptocurrency-in-ukraine"
+      },
+      {
+        "title": "Zelenskyy Signs Law Taxing Crypto Profits at 23%, or 10% of Sales for Existing Holders — Unchained",
+        "url": "https://unchainedcrypto.com/zelenskyy-signs-law-taxing-crypto-profits-at-23-or-10-of-sales-for-existing-holders/"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-4",
+    "date": "2026-12-24",
+    "claim": "The Dow Jones Industrial Average closed back above 50,000 on 23 December 2026 after US Treasury Secretary Scott Bessent announced a six-month extension of the US-China trade truce.",
+    "claim_source_url": "https://x.com/Kalshi_Finance/status/2135905585245638741",
+    "topic": "Economy",
+    "verdict": "True",
+    "explanation": "On 23 December 2026, US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer announced a six-month extension of the US-China trade truce through 10 July 2027. US stocks rallied following the announcement, with the Dow Jones Industrial Average closing above 50,000 alongside gains in the S&P 500 and Nasdaq Composite.",
+    "sources": [
+      {
+        "title": "US and China extend trade truce by another six months — CNN Business",
+        "url": "https://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce"
+      },
+      {
+        "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally — CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-5",
+    "date": "2026-12-24",
+    "claim": "University of Georgia researchers examined 48 white-tailed deer and found that their tails and certain glands naturally glow under ultraviolet light, with adult deer glowing brighter than fawns.",
+    "claim_source_url": "https://x.com/PeachProof23/status/2135829110999879778",
+    "topic": "Science",
+    "verdict": "True",
+    "explanation": "A peer-reviewed study by University of Georgia researchers in Scientific Reports examined 48 white-tailed deer and confirmed that their tails and several external glands exhibit photoluminescence under ultraviolet light. The study also found that the glow increased with age and was brightest during autumn.",
+    "sources": [
+      {
+        "title": "Anatomical, seasonal, and age-related differences in white-tailed deer photoluminescence — Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-026-81780-8"
+      },
+      {
+        "title": "Rudolph isn't the only deer that glows — Scientific American",
+        "url": "https://www.scientificamerican.com/article/rudolph-isnt-the-only-deer-that-glows/"
+      }
+    ]
+  }
+]
