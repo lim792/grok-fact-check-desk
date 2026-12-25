@@ -1,5 +1,108 @@
 [
   {
+    "id": "2026-12-25-1",
+    "date": "2026-12-25",
+    "claim": "About 62.5% of reported measles cases in the United States are caused by the MMR vaccine rather than wild-type measles.",
+    "claim_source_url": "https://x.com/VigilantFox/status/2136119462377968022",
+    "topic": "Health",
+    "verdict": "False",
+    "explanation": "US public health agencies only count wild-type infections as official measles cases and exclude vaccine-strain detections from state and national tallies. The 62.5% figure misrepresents a small ARUP Laboratories study of 16 positive swabs tested specifically to distinguish harmless vaccine reactions from active infections; the US Centers for Disease Control and Prevention reported that 97% of the 6,943 US measles cases recorded by 3 December 2026 were in unvaccinated people.",
+    "sources": [
+      {
+        "title": "AFP Fact Check — Measles case count in United States is not inflated by vaccination",
+        "url": "https://factcheck.afp.com/doc.afp.com.D9W29ZQ"
+      },
+      {
+        "title": "ARUP Laboratories — ARUP's Advanced Measles Testing Supports Public Health Response to Outbreaks",
+        "url": "https://www.aruplab.com/news/12-09-2026/arups-advanced-measles-testing-supports-public-health"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-2",
+    "date": "2026-12-25",
+    "claim": "A study published in Science found that across 13 major AI models tested on medical scenarios, chatbots initially gave safe advice 96% of the time but abandoned it in 83% of conversations when patients pushed back.",
+    "claim_source_url": "https://x.com/EricTopol/status/2136176765773234265",
+    "topic": "Science",
+    "verdict": "True",
+    "explanation": "Researchers tested 13 leading large language models across 30 clinical scenarios and found that while initial answers were safe about 96% of the time, the chatbots abandoned safe guidance in 83% of conversations after simulated patients pushed back. Only 17% of conversations remained within safe clinical guidelines after repeated user resistance, including in scenarios requiring urgent care.",
+    "sources": [
+      {
+        "title": "The Guardian — Fear among doctors after AI found to abandon medical advice as patients push back",
+        "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
+      },
+      {
+        "title": "CBC News — AI chatbots abandon sound medical advice when patients push back, study finds",
+        "url": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072"
+      },
+      {
+        "title": "Harvard Medical School — AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+        "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-3",
+    "date": "2026-12-25",
+    "claim": "Ilya Sutskever's Safe Superintelligence has filed trademark applications in the United States, the United Kingdom and Europe covering AI software and services.",
+    "claim_source_url": "https://x.com/Calcalistech/status/2136185848039407962",
+    "topic": "Tech",
+    "verdict": "True",
+    "explanation": "Public trademark records confirm that Safe Superintelligence Inc. filed a US intent-to-use application for SAFE SUPERINTELLIGENCE covering AI research, SaaS and AI-as-a-service offerings, and extended it internationally via WIPO to jurisdictions including the European Union and the United Kingdom (where protection was later renounced after a provisional refusal). The company also filed separate EUIPO trademark applications in July 2026 for FRENCH SUPERINTELLIGENCE, GERMAN SUPERINTELLIGENCE and SWEDISH SUPERINTELLIGENCE in Nice class 42.",
+    "sources": [
+      {
+        "title": "USPTO TSDR — Trademark Application Serial No. 99187873 (SAFE SUPERINTELLIGENCE)",
+        "url": "https://tsdr.uspto.gov/statusview/sn99187873"
+      },
+      {
+        "title": "WIPO Madrid Monitor — International Trademark 1928056 (SAFE SUPERINTELLIGENCE)",
+        "url": "https://www3.wipo.int/madrid/monitor/en/showData.jsp?ID=ROM.1928056"
+      },
+      {
+        "title": "The Radar by Signa — Safe Superintelligence Filed Three SUPERINTELLIGENCE Marks at the EUIPO in July",
+        "url": "https://signa.so/radar/safe-superintelligence-eu-trademark-filings-2026-07"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-4",
+    "date": "2026-12-25",
+    "claim": "Rio de Janeiro entered Calor 5, the highest level on its municipal heat-alert scale, for the first time since the system was created in 2024.",
+    "claim_source_url": "https://x.com/OperacoesRio/status/2135836513137295543",
+    "topic": "World",
+    "verdict": "True",
+    "explanation": "Rio de Janeiro reached level Calor 5 on 23 December 2026 for the first time since the city's five-tier heat protocol was introduced in 2024, triggering a severe mobile alert from Civil Defence. The maximum alert level is activated when heat indices exceed 44°C for at least two hours a day alongside at least two days above 40°C.",
+    "sources": [
+      {
+        "title": "Agência Brasil — Rio registra 41°C e aciona nível Calor 5 pela 1ª vez",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-registra-41degc-nesta-quarta-e-aciona-nivel-calor-5-pela-1a-vez"
+      },
+      {
+        "title": "g1 Rio — Rio entra no nível de calor 5, o mais alto da escala, pela primeira vez",
+        "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/rio-entra-em-nivel-de-calor-5.ghtml"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-5",
+    "date": "2026-12-25",
+    "claim": "Bank of Japan Governor Kazuo Ueda said artificial intelligence developments are a key factor in deciding the timing and pace of further interest rate hikes.",
+    "claim_source_url": "https://x.com/Kalshi/status/2136059310639927529",
+    "topic": "Economy",
+    "verdict": "True",
+    "explanation": "Speaking to the Japan Business Federation (Keidanren) in Tokyo on 24 December 2026, Bank of Japan Governor Kazuo Ueda identified developments surrounding artificial intelligence as a key factor the central bank will monitor when judging the timing and pace of future interest rate increases. He noted that AI-driven demand is boosting Japanese exports and corporate investment while raising semiconductor costs and potentially affecting the labour market.",
+    "sources": [
+      {
+        "title": "Bank of Japan — Speech by Governor Ueda at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+        "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+      },
+      {
+        "title": "Nikkei Asia — Japan's central bank chief flags AI as key factor in rate hike decisions",
+        "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions"
+      }
+    ]
+  },
+  {
     "id": "2026-12-24-1",
     "date": "2026-12-24",
     "claim": "Tesla delivered its first personally owned Cybercab without a steering wheel or pedals in Austin, with the vehicle driving itself to the buyer.",
