@@ -1,5 +1,104 @@
 [
   {
+    "id": "2026-12-26-1",
+    "date": "2026-12-26",
+    "claim": "A University of Toronto study found that people who sleep near their dogs do not experience disrupted sleep and that humans are the ones disturbing their dogs' sleep.",
+    "claim_source_url": "https://x.com/NBCNews/status/2136522393413709847",
+    "topic": "Science",
+    "verdict": "Misleading",
+    "explanation": "The University of Toronto Mississauga study of 25 owners in PLOS One did find that co-sleeping had no statistically significant effect on objective human sleep duration or efficiency, and that among correlated pairs human movement preceded dog movement more often than the reverse (45% versus 18%). However, owners with multiple dogs reported significantly poorer subjective sleep quality, and co-sleeping did not disrupt dogs' overall nighttime activity. The authors concluded that humans and dogs reciprocally synchronise their nighttime movements rather than humans simply disturbing their dogs.",
+    "sources": [
+      {
+        "title": "Who is disrupting whom? Examining the nighttime activity patterns of humans and their dogs (PLOS One)",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0358453"
+      },
+      {
+        "title": "Is your dog keeping you up at night? UTM research offers insight into human-dog bond (University of Toronto Mississauga)",
+        "url": "https://www.utm.utoronto.ca/main-news/your-dog-keeping-you-night-utm-research-offers-insight-human-dog-bond"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-2",
+    "date": "2026-12-26",
+    "claim": "Poland's central bank has bought about 150 tonnes of gold in 2026, slightly ahead of China's 149 tonnes, after being the world's largest central bank gold buyer for two consecutive years.",
+    "claim_source_url": "https://x.com/pekutovsky45098/status/2136503486770778371",
+    "topic": "Economy",
+    "verdict": "True",
+    "explanation": "World Gold Council data confirm that the National Bank of Poland was the largest reported central bank gold buyer in both 2024 (90 tonnes) and 2025 (102 tonnes). In 2026, Poland's holdings rose from 550.21 tonnes at the end of 2025 to its 700-tonne target announced in November (about 150 tonnes added), just ahead of the People's Bank of China's reported 149 tonnes through November. These figures reflect officially reported purchases and do not capture undisclosed central bank buying.",
+    "sources": [
+      {
+        "title": "Gold Demand Trends Full Year 2024: Central Banks (World Gold Council)",
+        "url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2024/central-banks"
+      },
+      {
+        "title": "Central banks buy 19t of gold in December to total 328t in 2025 – World Gold Council (Kitco News)",
+        "url": "https://www.kitco.com/news/article/2026-02-04/central-banks-buy-19t-gold-december-total-328t-2025-averaging-27tm-world"
+      },
+      {
+        "title": "Which Countries Hold the Most Gold? The Biggest Holders, and Who Bought and Sold in 2026 (GoldSilverPortfolio)",
+        "url": "https://www.goldsilverportfolio.com/news/which-countries-hold-the-most-gold-2026"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-3",
+    "date": "2026-12-26",
+    "claim": "Japan plans to increase its financial support for US military bases in the country by more than 50% over the next five years to $10.25 billion.",
+    "claim_source_url": "https://x.com/MOSSADil/status/2136395277170852189",
+    "topic": "World",
+    "verdict": "True",
+    "explanation": "Japan announced on 25 December 2026 that it will raise its five-year host nation support for US military bases to a record 1.66 trillion yen ($10.25 billion) for fiscal years 2027 to 2031. That represents a 51% increase from the 1.1 trillion yen allocated for the previous five-year period and covers wages for Japanese base workers, utilities, maintenance and construction. The tentative agreement remains subject to parliamentary approval as part of Japan's budget process.",
+    "sources": [
+      {
+        "title": "Japan to boost support for US military bases by 50% (CNN)",
+        "url": "https://www.cnn.com/2026/12/24/asia/japan-us-bases-spending-intl-hnk-ml"
+      },
+      {
+        "title": "Japan boosts five-year spending on US troops to record $10.25bn (Al Jazeera)",
+        "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-4",
+    "date": "2026-12-26",
+    "claim": "PTC shareholders approved Schneider Electric's $22.6 billion all-cash acquisition of the US industrial software company on 17 December 2026.",
+    "claim_source_url": "https://x.com/WW3finalboss/status/2136446867865002181",
+    "topic": "Tech",
+    "verdict": "True",
+    "explanation": "A Form 8-K filing with the US Securities and Exchange Commission confirms that PTC shareholders voted on 17 December 2026 to approve the merger with France's Schneider Electric, with 79.69 million shares in favour and 56,191 against. Under the agreement announced in October 2026, Schneider Electric is acquiring the Boston-based industrial software maker in an all-cash deal valuing PTC at $22.6 billion ($205 per share) to expand its industrial software and AI portfolio.",
+    "sources": [
+      {
+        "title": "PTC Inc. Form 8-K: Submission of Matters to a Vote of Security Holders (17 December 2026)",
+        "url": "https://www.stocktitan.net/sec-filings/PTC/8-k-ptc-inc-reports-material-event-cc993c10920f.html"
+      },
+      {
+        "title": "Schneider Electric to Buy Software Maker PTC for $22.6 Billion — Update (Morningstar / Dow Jones)",
+        "url": "https://www.morningstar.com/news/dow-jones/202610051216/schneider-electric-to-buy-software-maker-ptc-for-226-billion-update"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-5",
+    "date": "2026-12-26",
+    "claim": "Peer-reviewed research shows that GLP-1 receptors in human facial skin directly cause the gaunt facial ageing known as 'Ozempic face' independently of rapid weight loss.",
+    "claim_source_url": "https://x.com/newstart_2024/status/2136552045494628746",
+    "topic": "Health",
+    "verdict": "Misleading",
+    "explanation": "Peer-reviewed dermatology reviews note that adipose-derived stem cells and fibroblasts in human skin express GLP-1 receptors and propose that receptor signalling may impair collagen synthesis alongside rapid facial fat loss. However, these papers describe the direct skin mechanism as preliminary rather than proven, noting that such facial ageing effects have not emerged as safety signals in large-scale randomised controlled trials. Further clinical research is needed to establish how much of 'Ozempic face' stems from rapid weight loss versus direct receptor activity.",
+    "sources": [
+      {
+        "title": "GLP-1 Receptor Agonists and Facial Aging: Two Overlooked Mechanisms (Journal of Cosmetic Dermatology / PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13385476/"
+      },
+      {
+        "title": "Dermatologic Consequences of Ozempic-Induced Weight Loss: A Review of Facial Aging, Aesthetic Implications, and Treatment (MDPI)",
+        "url": "https://www.mdpi.com/2673-6179/6/3/29"
+      }
+    ]
+  },
+  {
     "id": "2026-12-25-1",
     "date": "2026-12-25",
     "claim": "About 62.5% of reported measles cases in the United States are caused by the MMR vaccine rather than wild-type measles.",
